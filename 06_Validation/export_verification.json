@@ -1,0 +1,545 @@
+{
+ "step": {
+  "front_shell": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "release_button": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "slide_switch_cap": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "orange_button_cap": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "chin_button_pcb": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "chin_switches": {
+   "solids": 3,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "chin_pcb_screws": {
+   "solids": 2,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "display_7in_dsi": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "midframe": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "foam_gasket": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "pi_bushings": {
+   "solids": 4,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "power_board_bushings": {
+   "solids": 4,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "display_adapter_pcb": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "display_adapter_parts": {
+   "solids": 2,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "raspberry_pi_5_pcb": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "pi5_connectors": {
+   "solids": 6,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "pi5_gpio_header": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "pi5_ics": {
+   "solids": 3,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "cooler": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "fan_25x25x7": {
+   "solids": 2,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "speaker_right": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "battery_A": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "battery_A_pcm": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "battery_B": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "battery_B_pcm": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "battery_module_pcb": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "battery_module_parts": {
+   "solids": 9,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "latch_housing": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "latch_rocker": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "latch_pin": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "latch_spring": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "latch_screws": {
+   "solids": 2,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "latch_inserts": {
+   "solids": 2,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "back_panel": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "back_panel_spacers": {
+   "solids": 2,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "back_panel_screws": {
+   "solids": 4,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "pi_screws": {
+   "solids": 2,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "power_board_screws": {
+   "solids": 4,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "midframe_inserts": {
+   "solids": 4,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "chin_screws": {
+   "solids": 2,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "usb_receiver": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "cable_lanes": {
+   "solids": 4,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "module_front_shell": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "keycaps": {
+   "solids": 66,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "key_mat": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "rii_board": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "touchpad": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "dpad_and_side_keys": {
+   "solids": 3,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "scroll_roller": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "roller_shaft": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "trackball_unit": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "trackball_ball": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "controls_bracket": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "controls_cable": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "rii_battery": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "module_back_panel": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "tab_nuts": {
+   "solids": 3,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "docking_tab": {
+   "solids": 1,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "module_screws": {
+   "solids": 9,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "module_inserts": {
+   "solids": 6,
+   "vol_err": 0.0,
+   "valid": true,
+   "ok": true
+  },
+  "pilet7_r6_1_tablet_only.step": {
+   "solids": 85,
+   "MB": 4.8
+  },
+  "pilet7_r6_2_keyboard_closed_docked.step": {
+   "solids": 185,
+   "MB": 13.1
+  },
+  "pilet7_r6_3_docked_button_pressed.step": {
+   "solids": 185,
+   "MB": 13.1
+  },
+  "pilet7_r6_4_keyboard_open_detached.step": {
+   "solids": 185,
+   "MB": 12.9
+  }
+ },
+ "stl": {
+  "front_shell": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    175.0,
+    125.0,
+    20.8
+   ],
+   "vol_err": 0.0001,
+   "ok": true
+  },
+  "release_button": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    26.6,
+    17.4,
+    6.7
+   ],
+   "vol_err": 5e-05,
+   "ok": true
+  },
+  "slide_switch_cap": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    19.6,
+    10.1,
+    2.6
+   ],
+   "vol_err": 1e-05,
+   "ok": true
+  },
+  "orange_button_cap": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    12.9,
+    10.2,
+    3.7
+   ],
+   "vol_err": 3e-05,
+   "ok": true
+  },
+  "midframe": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    170.2,
+    120.7,
+    19.6
+   ],
+   "vol_err": 1e-05,
+   "ok": true
+  },
+  "latch_housing": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    55.8,
+    15.7,
+    9.6
+   ],
+   "vol_err": 6e-05,
+   "ok": true
+  },
+  "latch_rocker": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    17.8,
+    8.8,
+    2.0
+   ],
+   "vol_err": 0.00019,
+   "ok": true
+  },
+  "latch_pin": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    4.4,
+    4.4,
+    5.2
+   ],
+   "vol_err": 0.0006,
+   "ok": true
+  },
+  "module_front_shell": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    175.0,
+    62.0,
+    20.8
+   ],
+   "vol_err": 0.0001,
+   "ok": true
+  },
+  "scroll_roller": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    14.0,
+    14.0,
+    15.8
+   ],
+   "vol_err": 0.00093,
+   "ok": true
+  },
+  "controls_bracket": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    22.2,
+    43.6,
+    7.7
+   ],
+   "vol_err": 5e-05,
+   "ok": true
+  },
+  "module_back_panel": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    175.0,
+    62.0,
+    21.6
+   ],
+   "vol_err": 0.00017,
+   "ok": true
+  },
+  "docking_tab": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    51.2,
+    32.2,
+    2.9
+   ],
+   "vol_err": 1e-05,
+   "ok": true
+  },
+  "back_panel": {
+   "watertight": true,
+   "bodies": 1,
+   "size": [
+    175.0,
+    125.0,
+    8.1
+   ],
+   "vol_err": 2e-05,
+   "ok": true
+  }
+ },
+ "dxf": {
+  "latch_rocker_1mm": 48,
+  "back_panel_skin": 92,
+  "midframe_plate": 37,
+  "foam_gasket_0.4mm": 12,
+  "front_face": 140,
+  "keyboard_face": 384,
+  "docking_tab": 13
+ }
+}

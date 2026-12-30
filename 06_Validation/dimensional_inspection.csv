@@ -1,0 +1,51 @@
+Dimension,Measured mm,Nominal mm,Deviation,Limit,Basis of the nominal,Status
+Tablet width,175.0,175,0.0,0.02,documented,PASS
+Tablet height,125.0,125,0.0,0.02,documented,PASS
+Tablet thickness,28.0,28,0.0,0.02,documented,PASS
+Keyboard width,175.0,175,0.0,0.02,photo V11,PASS
+Keyboard height,62.0,62,0.0,0.02,photo V11 +-0.3,PASS
+Keyboard thickness without keys,28.0,28,0.0,0.02,photo U1,PASS
+Gap keyboard to tablet,0.15,0.15,-0.0,0.02,design,PASS
+Split line from rear,7.2,7.2,-0.0,0.02,photo U1 +-0.7,PASS
+Front shell side wall,2.0,2.0,0.0,0.02,design,PASS
+Front face thickness at the chin,2.0,2.0,0.0,0.02,design,PASS
+Front lip over the display edge,1.6,1.6,0.0,0.02,design,PASS
+Back panel skin,1.8,1.8,-0.0,0.02,design,PASS
+Display opening width,162.3,162.3,0.0,0.05,photo +-0.5,PASS
+Display opening centre X,87.65,87.65,0.0,0.05,photo,PASS
+Display opening height,96.1,96.1,0.0,0.05,photo +-0.5,PASS
+Display pocket height,100.4,100.4,0.0,0.05,fits 99.75 panels,PASS
+Display placeholder height,99.8,99.8,0.0,0.02,datasheet range,PASS
+Docking slot width,52.0,52.0,0.0,0.05,photo V2,PASS
+Docking slot centre,87.5,87.5,0.0,0.05,photo V2,PASS
+Docking slot height,3.4,3.4,-0.0,0.05,photo U1,PASS
+Docking tab width,51.2,51.2,-0.0,0.02,photo U1,PASS
+Docking tab thickness,2.9,2.9,0.0,0.02,inferred,PASS
+Docking travel,11.8,11.8,0.0,0.02,photo U1 +-0.7,PASS
+Tab pocket diameter,5.0,5.0,-0.0,0.02,photo U1,PASS
+Tab pocket X,108.0,108,0.0,0.02,photo U1,PASS
+Tab pocket floor,19.05,19.05,0.0,0.02,design,PASS
+Tab screw hole 1,2.9,2.9,-0.0,0.02,M2.5 clearance,PASS
+Back panel screw tube 1,2.9,2.9,-0.0,0.02,M2.5 clearance,PASS
+Tab screw hole 2,2.9,2.9,-0.0,0.02,M2.5 clearance,PASS
+Back panel screw tube 2,2.9,2.9,-0.0,0.02,M2.5 clearance,PASS
+Tab screw hole 3,2.9,2.9,-0.0,0.02,M2.5 clearance,PASS
+Back panel screw tube 3,2.9,2.9,-0.0,0.02,M2.5 clearance,PASS
+Latch insert hole 1,3.7,3.7,-0.0,0.02,insert OD 4.0,PASS
+Latch insert hole 2,3.7,3.7,-0.0,0.02,insert OD 4.0,PASS
+Keyboard case insert hole 1,3.7,3.7,-0.0,0.02,insert OD 4.0,PASS
+Keyboard case insert hole 2,3.7,3.7,-0.0,0.02,insert OD 4.0,PASS
+Keyboard case insert hole 3,3.7,3.7,-0.0,0.02,insert OD 4.0,PASS
+Keyboard case insert hole 4,3.7,3.7,-0.0,0.02,insert OD 4.0,PASS
+Pi 5 hole 1 (58 x 49 pattern),7.5,7.5,0.0,0.02,Raspberry Pi drawing,PASS
+Midframe hole over Pi hole 1,7.5,7.5,0.0,0.02,must line up,PASS
+Pi 5 hole 2 (58 x 49 pattern),56.5,56.5,0.0,0.02,Raspberry Pi drawing,PASS
+Midframe hole over Pi hole 2,56.5,56.5,0.0,0.02,must line up,PASS
+Pi 5 hole 3 (58 x 49 pattern),7.5,7.5,0.0,0.02,Raspberry Pi drawing,PASS
+Midframe hole over Pi hole 3,7.5,7.5,0.0,0.02,must line up,PASS
+Pi 5 hole 4 (58 x 49 pattern),56.5,56.5,0.0,0.02,Raspberry Pi drawing,PASS
+Midframe hole over Pi hole 4,56.5,56.5,0.0,0.02,must line up,PASS
+Latch housing floor under axle,0.95,0.95,0.0,0.02,"design, was 0.55",PASS
+Slot in latch housing,3.4,3.4,-0.0,0.05,same as shell,PASS
+Battery A width,60.0,60.0,0.0,0.02,original drawing,PASS
+Battery A thickness,12.0,12.0,0.0,0.02,listing,PASS
