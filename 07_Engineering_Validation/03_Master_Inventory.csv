@@ -1,0 +1,64 @@
+Component,CAD or source file,Print file,Bodies,Envelope mm,Material,Made by,Source of dimensions,Verification,Known issue,Note
+front_shell,01_CAD/Front_Shell/front_shell.step,02_STL/front_shell.stl,1,175.0 x 125.0 x 20.8,PETG or ASA,3D print,MEASURED/INFERRED,PASS (geometry only),,"exterior from original drawing, photos and renders; interior bosses DESIGN"
+release_button,01_CAD/Keyboard_Assembly/release_button.step,02_STL/release_button.stl,1,26.6 x 17.4 x 6.7,PETG or ASA,3D print,MEASURED/DESIGN,PASS (geometry only),,"visible face MEASURED; flange, spring lug and fork DESIGN"
+slide_switch_cap,01_CAD/Front_Shell/slide_switch_cap.step,02_STL/slide_switch_cap.stl,1,19.6 x 10.1 x 2.6,PETG or ASA,3D print,MEASURED/INFERRED,PASS (geometry only),,
+orange_button_cap,01_CAD/Front_Shell/orange_button_cap.step,02_STL/orange_button_cap.stl,1,12.9 x 10.2 x 3.7,PETG or ASA,3D print,MEASURED/DESIGN,PASS (geometry only),,
+chin_button_pcb,01_CAD/Internal_Components/chin_button_pcb.step,,1,45.1 x 14.7 x 1.6,FR4,PCB,DESIGN,BLOCKED,BLOCKED,original board not published
+chin_switches,01_CAD/Internal_Components/chin_switches.step,,3,25.0 x 6.0 x 3.1,purchased,buy,PLACEHOLDER,NOT TESTED,,
+chin_pcb_screws,01_CAD/Fasteners/chin_pcb_screws.step,,2,44.0 x 3.7 x 5.5,purchased,buy,DESIGN,ESTIMATED,,2x M2x4 thread-forming
+display_7in_dsi,01_CAD/Display_Assembly/display_7in_dsi.step,,1,165.0 x 99.8 x 4.5,purchased,buy,PLACEHOLDER,BLOCKED,BLOCKED: part number unknown,ILI9881C + GT911 panel; outline unpublished
+midframe,01_CAD/Internal_Components/midframe.step,02_STL/midframe.stl,1,170.2 x 120.7 x 19.6,PETG or ASA,3D print,INFERRED/DESIGN,PASS (geometry only),,"plate, cut-out, blocks and FPC window from V1; tongues and thickness DESIGN"
+foam_gasket,01_CAD/Display_Assembly/foam_gasket.step,,1,159.0 x 95.8 x 0.4,0.4 mm foam tape,cut,DESIGN,PASS (geometry only),,0.4 mm foam tape
+pi_bushings,01_CAD/Fasteners/pi_bushings.step,,4,55.0 x 64.0 x 3.8,purchased,buy,DESIGN,ESTIMATED,,"4x M2.5 flanged threaded bushing, body 3.3"
+power_board_bushings,01_CAD/Fasteners/power_board_bushings.step,,4,46.8 x 94.5 x 1.8,purchased,buy,DESIGN,ESTIMATED,,"4x M2.5 flanged threaded bushing, body 1.3"
+display_adapter_pcb,01_CAD/Internal_Components/display_adapter_pcb.step,,1,69.9 x 86.1 x 1.0,FR4,PCB,ORIGINAL outline,BLOCKED,BLOCKED: circuit unpublished,function INFERRED: routes the 40-pin panel FPC; netlist never published
+display_adapter_parts,01_CAD/Internal_Components/display_adapter_parts.step,,2,7.1 x 61.5 x 1.6,purchased,buy,ORIGINAL positions,ESTIMATED,,FPC connector and QFN seen in V1; heights PLACEHOLDER
+raspberry_pi_5_pcb,01_CAD/Internal_Components/raspberry_pi_5_pcb.step,,1,56.0 x 85.0 x 1.5,purchased,buy,ORIGINAL,ESTIMATED,,"85 x 56, hole pattern and port centres from RP-008347-DS"
+pi5_connectors,01_CAD/Internal_Components/pi5_connectors.step,,6,54.8 x 81.3 x 16.0,purchased,buy,ORIGINAL positions,ESTIMATED,,"port centres documented, body heights ESTIMATED"
+pi5_gpio_header,01_CAD/Internal_Components/pi5_gpio_header.step,,1,5.1 x 50.8 x 8.5,purchased,buy,ORIGINAL position,ESTIMATED,,
+pi5_ics,01_CAD/Internal_Components/pi5_ics.step,,3,18.8 x 43.5 x 2.4,purchased,buy,ESTIMATED,ESTIMATED,,
+cooler,01_CAD/Internal_Components/cooler.step,,1,30.6 x 62.0 x 11.2,purchased,buy,MEASURED layout (V8),ESTIMATED,,fins + 30 mm fan as in the official render; envelope of the Raspberry Pi Active Cooler (13.7 high)
+fan_25x25x7,01_CAD/Internal_Components/fan_25x25x7.step,,2,25.0 x 7.0 x 25.0,purchased,buy,ORIGINAL position,BLOCKED,BLOCKED: drive circuit unknown,V1 shows a 25 mm axial fan on edge behind the vents
+speaker_right,01_CAD/Internal_Components/speaker_right.step,,1,5.7 x 20.0 x 11.0,purchased,buy,PLACEHOLDER,BLOCKED,BLOCKED: type unknown,behind the grille; the second speaker is unresolved
+battery_A,01_CAD/Internal_Components/battery_A.step,,1,79.6 x 60.0 x 12.0,purchased,buy,ORIGINAL footprint,ESTIMATED,"FAIL: rating, plug and swelling to be solved by pack choice",8000 mAh 29.6 Wh LiPo; thickness INFERRED
+battery_A_pcm,01_CAD/Internal_Components/battery_A_pcm.step,,1,10.2 x 58.0 x 9.0,purchased,buy,ORIGINAL footprint,ESTIMATED,,
+battery_B,01_CAD/Internal_Components/battery_B.step,,1,79.6 x 60.0 x 12.0,purchased,buy,ORIGINAL footprint,ESTIMATED,as battery_A,8000 mAh 29.6 Wh LiPo; thickness INFERRED
+battery_B_pcm,01_CAD/Internal_Components/battery_B_pcm.step,,1,10.2 x 58.0 x 9.0,purchased,buy,ORIGINAL footprint,ESTIMATED,,
+battery_module_pcb,01_CAD/Internal_Components/battery_module_pcb.step,,1,47.8 x 104.5 x 1.6,FR4,PCB,MEASURED size (V10),BLOCKED,BLOCKED: schematic incomplete,104.5 x 47.8; position and hole pattern DESIGN
+battery_module_parts,01_CAD/Internal_Components/battery_module_parts.step,,9,38.5 x 103.4 x 3.2,purchased,buy,MEASURED positions (V10),BLOCKED,BLOCKED,"inductor, TPS61088, USB-C, battery connectors, MOSFETs; +-1 mm"
+latch_housing,01_CAD/Keyboard_Assembly/latch_housing.step,02_STL/latch_housing.stl,1,55.8 x 15.7 x 9.6,PETG or ASA,3D print,ORIGINAL footprint / DESIGN,PASS (geometry only),,block outline and round opening from V1; cavities DESIGN
+latch_rocker,01_CAD/Keyboard_Assembly/latch_rocker.step,02_STL/latch_rocker.stl,1,17.8 x 8.8 x 2.0,steel,cut / turn,DESIGN,PASS (geometry only),,lifts the pin when the button goes down; 1 mm steel plate with a 2 mm steel rod as axle; relief on the underside clears the tilting pin slot
+latch_pin,01_CAD/Keyboard_Assembly/latch_pin.step,02_STL/latch_pin.stl,1,4.4 x 4.4 x 5.2,steel,cut / turn,DESIGN,PASS (geometry only),,"enters the pocket from the FRONT, as the photo requires; flats stop it turning"
+latch_spring,01_CAD/Keyboard_Assembly/latch_spring.step,,1,4.2 x 4.2 x 5.5,purchased,buy,DESIGN,ESTIMATED,,"compression spring OD 4.2, wire 0.4, 5 active turns, free length 7.5; envelope only"
+latch_screws,01_CAD/Fasteners/latch_screws.step,,2,47.5 x 4.5 x 9.7,purchased,buy,DESIGN,ESTIMATED,,2x M2.5x8
+latch_inserts,01_CAD/Fasteners/latch_inserts.step,,2,46.7 x 3.7 x 4.0,purchased,buy,DESIGN,ESTIMATED,,2x M2.5x4 heat-set
+back_panel,01_CAD/Back_Shell/back_panel.step,02_STL/back_panel.stl,1,175.0 x 125.0 x 8.2,Aluminium 6061,CNC,DOCUMENTED material / MEASURED layout,PASS (geometry only),,"CNC aluminium (S20); ribs, grille and GPIO slot scaled from the Pilet 5 panel render"
+back_panel_spacers,01_CAD/Fasteners/back_panel_spacers.step,,2,5.0 x 63.0 x 14.4,purchased,buy,DESIGN,ESTIMATED,,2x spacer 5.0/2.7 x 14.4
+back_panel_screws,01_CAD/Fasteners/back_panel_screws.step,,4,166.3 x 64.9 x 20.0,purchased,buy,INFERRED,ESTIMATED,,2x M2.5x20 + 2x M2.5x6 countersunk
+pi_screws,01_CAD/Fasteners/pi_screws.step,,2,4.5 x 62.5 x 6.7,purchased,buy,INFERRED,ESTIMATED,,2x M2.5x5
+power_board_screws,01_CAD/Fasteners/power_board_screws.step,,4,45.3 x 93.0 x 4.6,purchased,buy,DESIGN,ESTIMATED,,4x M2.5x3
+midframe_inserts,01_CAD/Fasteners/midframe_inserts.step,,4,165.2 x 89.8 x 19.6,purchased,buy,DESIGN,ESTIMATED,,"2x M2.5x4, 2x M2.5x5 heat-set"
+chin_screws,01_CAD/Fasteners/chin_screws.step,,2,164.3 x 4.5 x 12.3,purchased,buy,INFERRED,ESTIMATED,,"2x M2.5x10 socket cap, black"
+usb_receiver,01_CAD/Keyboard_Assembly/usb_receiver.step,,1,12.2 x 7.6 x 4.6,purchased,buy,INFERRED,ESTIMATED,,2.4 GHz receiver of the Rii keyboard in the USB 3.0 port; size ESTIMATED
+cable_lanes,01_CAD/Internal_Components/cable_lanes.step,,4,128.7 x 91.5 x 17.9,purchased,buy,ESTIMATED,ESTIMATED,ESTIMATED,"reserved space, not verified routes: battery leads, 5 V lead, DSI flat cable, panel flat cable"
+module_front_shell,01_CAD/Keyboard_Assembly/module_front_shell.step,02_STL/module_front_shell.stl,1,175.0 x 62.0 x 20.8,PETG or ASA,3D print,"MEASURED (V11,V12,U1)",PASS (geometry only),,"outline, all openings, recess and split line measured; inner bosses and ribs DESIGN"
+keycaps,01_CAD/Keyboard_Assembly/keycaps.step,,66,105.5 x 52.8 x 3.9,purchased,buy,MEASURED (V11),ESTIMATED,,"66 keys of the modified Rii keyboard; use the original rubber keys, STL is a stand-in"
+key_mat,01_CAD/Keyboard_Assembly/key_mat.step,,1,144.2 x 53.0 x 2.2,purchased,buy,PLACEHOLDER,NOT TESTED,,rubber dome sheet of the Rii keyboard
+rii_board,01_CAD/Keyboard_Assembly/rii_board.step,,1,145.2 x 54.0 x 1.0,purchased,buy,PLACEHOLDER,NOT TESTED,NOT TESTED: measure donor,modified Rii mini keyboard electronics; real outline must be measured on the donor
+touchpad,01_CAD/Keyboard_Assembly/touchpad.step,,1,33.7 x 33.7 x 4.2,purchased,buy,MEASURED (V11),ESTIMATED,,"33.7 x 33.7, recessed in a bevelled frame; recess depth ESTIMATED"
+dpad_and_side_keys,01_CAD/Keyboard_Assembly/dpad_and_side_keys.step,,3,37.2 x 16.4 x 4.3,purchased,buy,MEASURED (V11),ESTIMATED,,part of the Rii key set
+scroll_roller,01_CAD/Keyboard_Assembly/scroll_roller.step,02_STL/scroll_roller.stl,1,15.8 x 14.0 x 14.0,PETG or ASA,3D print,MEASURED length (V11) / ESTIMATED diameter,PASS (geometry only),,
+roller_shaft,01_CAD/Keyboard_Assembly/roller_shaft.step,,1,19.7 x 3.0 x 3.0,purchased,buy,DESIGN,ESTIMATED,,3 mm steel pin; the original encoder is not published
+trackball_unit,01_CAD/Keyboard_Assembly/trackball_unit.step,,1,16.2 x 16.2 x 10.4,purchased,buy,MEASURED bezel (V11),ESTIMATED,,read as a trackball from its round shiny insert (INFERRED); body is a PLACEHOLDER
+trackball_ball,01_CAD/Keyboard_Assembly/trackball_ball.step,,1,7.6 x 7.6 x 7.6,purchased,buy,MEASURED (V11),ESTIMATED,,
+controls_bracket,01_CAD/Keyboard_Assembly/controls_bracket.step,02_STL/controls_bracket.stl,1,22.2 x 43.6 x 7.7,PETG or ASA,3D print,DESIGN,PASS (geometry only),,carries the roller shaft and the trackball; original support never published
+controls_cable,01_CAD/Keyboard_Assembly/controls_cable.step,,1,11.7 x 4.0 x 0.3,purchased,buy,DESIGN,ESTIMATED,ESTIMATED,flat cable lane from the trackball/roller to the board; ORIGINAL wiring unknown
+rii_battery,01_CAD/Keyboard_Assembly/rii_battery.step,,1,40.0 x 30.0 x 4.1,purchased,buy,PLACEHOLDER,NOT TESTED,no charging access,450 mAh cell of the donor keyboard
+module_back_panel,01_CAD/Keyboard_Assembly/module_back_panel.step,02_STL/module_back_panel.stl,1,175.0 x 62.0 x 21.6,PETG or ASA,3D print,MEASURED outline / DESIGN,PASS (geometry only),,dark lower half; posts support the board and the docking tab
+tab_nuts,01_CAD/Fasteners/tab_nuts.step,,3,40.8 x 5.0 x 2.0,purchased,buy,DESIGN,ESTIMATED,,"3x M2.5 hex nut ISO 4032 (5.0 x 2.0), held with a drop of glue"
+docking_tab,01_CAD/Keyboard_Assembly/docking_tab.step,02_STL/docking_tab.stl,1,51.2 x 32.1 x 2.9,PETG or ASA,3D print,MEASURED (U1),PASS (geometry only),,"two thick pads, thinner middle, blind front pocket; hidden root with 3 nut pockets DESIGN"
+module_screws,01_CAD/Fasteners/module_screws.step,,9,168.0 x 56.4 x 25.0,purchased,buy,DESIGN,ESTIMATED,,"4x M2.5x25 + 3x M2.5x20 csk, 2x M2.5x8 pan; the face shows no screws in any photo"
+module_inserts,01_CAD/Fasteners/module_inserts.step,,6,167.0 x 55.4 x 7.1,purchased,buy,DESIGN,ESTIMATED,,"6x M2.5 heat-set, OD 4.0"
+nvme-module.kicad_pcb,04_Electronics/PCB/NVMe_module_ORIGINAL/nvme-module.kicad_pcb,,,64.0 x 31.0,FR4,PCB,ORIGINAL,"PASS (ERC, DRC)",,
+battery_module_published_fragment.kicad_sch,04_Electronics/Schematics/battery_module_published_fragment.kicad_sch,,,,FR4,PCB,transcription,BLOCKED: fragment,,
+config.txt,08_Engineering_Validation/software/config.txt,,,,,,DESIGN,PASS (names only),not run on hardware,

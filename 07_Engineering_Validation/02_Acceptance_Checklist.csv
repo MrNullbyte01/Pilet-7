@@ -1,0 +1,45 @@
+Area,Item,Status,Evidence,Action,Critical
+Mechanical,Exported parts are valid solids,PASS,"60 parts, 64 STEP files re-read",,
+Mechanical,"Print meshes closed, correct scale in mm",PASS,"14 STL files watertight, volume matches the solid",,
+Mechanical,Dimensions of the exported STEP files,PASS,50 of 50 within limits (dimensional_inspection.csv),,
+Mechanical,"No intersecting parts, docked, pressed, sliding",PASS,0 collisions; 7 of 7 planted faults found,,
+Mechanical,Every part can be fitted and removed in order,PASS,"33 of 33 steps free, along the modelled paths",,
+Mechanical,Every screw reachable with a driver,PASS,25 of 25 screws,,
+Mechanical,Keyboard layout matches the photos,PASS,"66 keys, mean error 0.2 to 0.4 mm on three photos",,
+Mechanical,Printed fits,ESTIMATED,Tolerance simulation with assumed printer spread: fits listed 99 % or better except the battery bay,Print the test pieces first,
+Mechanical,Thinnest printed features,ESTIMATED,"Key webs 0.82 mm, docking-tab nut floor 0.8 mm, latch floor over the slot 0.95 mm",0.4 mm nozzle; no larger,
+Mechanical,"Original internal latch, keyboard inside, screws",BLOCKED,Never shown in any source; ours is an own design,,
+Display,Panel type and part number,BLOCKED,Soulscircuit names only controller chips and resolution,"Buy a panel first, then set disp, open_x, open_y",CRITICAL
+Display,Pocket accepts common panels 99.75 mm high,PASS,Pocket now 100.4 mm (was 99.6),,
+Display,Panel width fits the opening,FAIL,"Common bare panels are 161.6 mm wide, the opening is 162.3 mm: needs a wider cover glass or a frame",Decide with the panel in hand,CRITICAL
+Display,Adapter board (40-pin to Pi DSI),BLOCKED,Outline only; no schematic published,,CRITICAL
+Display,Flat-cable routes,ESTIMATED,Space reserved in CAD; connector positions unknown,,
+Display,Linux driver,BLOCKED,"ILI9881C driver exists, but each panel needs its own start-up data",,
+Keyboard,Exact Rii model,BLOCKED,"Only ""modified Rii"" is stated",,
+Keyboard,Power and radio,ESTIMATED,"Listings: 300 to 450 mAh own battery, 2.4 GHz USB receiver; standard USB keyboard and mouse for Linux",,
+Keyboard,Donor board fits,NOT TESTED,"Donor body 151 x 59 mm, our board space 145.2 x 54 mm",Open the donor and measure,
+Keyboard,Charging access when built in,FAIL,No opening is visible in any photo and none is modelled,"Charge before closing, or add an opening after measuring the donor",
+Keyboard,Roller and trackball wiring,BLOCKED,Unknown sensor and circuit,,
+Power,Battery pack current,FAIL,"2.1 to 2.6 A per pack under full Pi load, up to 4.2 A worst case; listings for this size range from 1.6 A to 24 A",Use packs with a datasheet stating at least 6 A continuous each,CRITICAL
+Power,Battery plug,FAIL,"Many such packs have JST PH plugs, rated 2 A",Use a connector rated at least 8 A,CRITICAL
+Power,Battery swelling space,FAIL,12.9 mm free above the back panel; a 12.2 mm pack swollen 8 % needs 13.2 mm,Choose packs of 11.9 mm or less when full,CRITICAL
+Power,"Battery board (charger, protection, boost)",BLOCKED,Only 23 parts of the schematic are published; charger chip unknown,,CRITICAL
+Power,Boost output voltage,PASS,Calculated 5.04 to 5.35 V from the published values; matches the 5.1 V claim,,
+Power,5.35 V upper limit,ESTIMATED,Above the 5.25 V USB limit in the worst tolerance case,Measure before connecting a Pi,
+Power,5 A at low battery,FAIL,A weak converter chip reaches 4.8 A at 3.0 V,Shut down at about 3.3 V under load,
+Power,NVMe plus 1.6 A USB plus full load together,FAIL,"5.8 A needed, 5 A stated",Do not allow this combination,
+Power,Second fan connection,BLOCKED,"The Pi has one fan header, used by the Active Cooler; the case-fan circuit is not published",,
+Electronics,Original NVMe board: DRC,PASS,"0 errors, 0 unconnected; also with all ignored rules switched on",,
+Electronics,Original NVMe board: ERC,PASS,"7 error messages, all explained (05_PCB_Audit.md); no wiring fault found",,
+Electronics,NVMe production files,PASS,"480 plated holes = 474 vias + 6 pads; 4 copper layers, same outline",,
+Electronics,NVMe board operation,NOT TESTED,ERC and DRC do not prove function,,
+Electronics,NVMe board fits the case,FAIL,6.55 mm tall with drive; no position free,Leave it out,
+Electronics,Audio and chin-button boards,BLOCKED,No complete design published,,
+Heat,"Pi at full load, fan on",ESTIMATED,Inside air 12 to 24 K above the room; at 30 C room the packs may pass the 50 C limit of one listing,Measure; limit the Pi clock if needed,
+Heat,Full load with the case fan stopped,FAIL,25 to 48 K above the room,Software must throttle or shut down,CRITICAL
+Strength,"Docking tab, 10 N at the keyboard edge",ESTIMATED,"Finite-element result: 13.1 MPa (99.5 % value), PETG about 45 MPa; printed parts vary",,
+Strength,"Drop, wear, vibration",NOT TESTED,,,
+Software,Overlay names and options,PASS,Checked against the official list,,
+Software,Audio driver TLV320AIC3105,FAIL,"Not enabled in the official Pi 5 kernel configuration (6.12, 6.18); no overlay",Build the module and write an overlay,
+Software,Battery reading and safe shutdown,BLOCKED,Monitor chip and firmware not published,,
+Software,Boot on hardware,NOT TESTED,No hardware,,
