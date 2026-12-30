@@ -1,0 +1,36 @@
+Reference (original),Part / value,Board,Evidence
+J1,USB_C_Receptacle_PowerOnly_6P,battery module,"S21,S22,S23"
+U2,TPS61088,battery module,"S1,S21,S22"
+U3,SMBJ40CA TVS,battery module,S22
+U4,"8-pin P-channel MOSFET, part no. not shown",battery module,"S21,S22"
+U5,"dual bipolar transistor, 6 pins, part no. not shown",battery module,"S21,S22"
+"C1, C2","22 uF (draft S22: 2.2 nF, 20 uF)",battery module,S21
+C3,0.1 uF,battery module,S21
+C4,22 uF,battery module,S21
+C15,0.1 uF bootstrap,battery module,S21
+C19,8.2 nF soft start (draft: 3.3 nF),battery module,S21
+C24,1.8 nF,battery module,S21
+C25,100 pF,battery module,S21
+C26,2.2 uF,battery module,S22
+R1,2.2 ohm,battery module,S21
+"R2, R3",5.1 k CC pull-down,battery module,S21
+R22,71D = 536 k (EIA-96),battery module,S22
+R23,169 k,battery module,S21
+R24,51 k,battery module,S21
+R25,100 k ILIM,battery module,S21
+R26,28.7 k,battery module,S21
+R34,47 k,battery module,S21
+U?,ATtiny412 power MCU,battery module,"S24, board text S23"
+U?,"TPS259xx eFuse, suffix not readable",battery module,S23
+Q2,MMBT2222,battery module,S23
+U3,TLV320AIC3105IRHBR codec,audio module,S25
+J2,54-00176 3.5 mm jack,audio module,S25
+"R1, R2",2 k I2C pull-ups,audio module,S25
+-,"10-pin 2.54 mm right-angle header, 2 speaker connectors, microphone, SOT-223 regulator",audio module,S26
+-,ALPS SKRBAGE010 key switches,later 2025 keyboard module (not modelled),S4
+-,"RP2040, QMK + Vial",later 2025 keyboard module (not modelled),S4
+-,USB-C on the docking edge,later 2025 keyboard module (not modelled),V9 photo
+-,"7-inch IPS 1280x800 DSI, ILI9881C + GT911",display,"S1,S3"
+-,"Modified Rii mini keyboard, model not stated",keyboard of the photographed device,S28
+"BT1, BT2",3.7 V 8000 mAh 29.6 Wh LiPo,battery,"S1,S2,V1"
+-,Raspberry Pi 5,computer,"S1,V1"

@@ -1,0 +1,61 @@
+Part,Group,Make,Bodies,Envelope mm,Evidence,Note
+front_shell,Front_Shell,3D print,1,175.0 x 125.0 x 20.8,MEASURED/INFERRED,"exterior from original drawing, photos and renders; interior bosses DESIGN"
+release_button,Keyboard_Assembly,3D print,1,26.6 x 17.4 x 6.7,MEASURED/DESIGN,"visible face MEASURED; flange, spring lug and fork DESIGN"
+slide_switch_cap,Front_Shell,3D print,1,19.6 x 10.1 x 2.6,MEASURED/INFERRED,
+orange_button_cap,Front_Shell,3D print,1,12.9 x 10.2 x 3.7,MEASURED/DESIGN,
+chin_button_pcb,Internal_Components,PCB (outline model),1,45.1 x 14.7 x 1.6,DESIGN,original board not published
+chin_switches,Internal_Components,buy,3,25.0 x 6.0 x 3.1,PLACEHOLDER,
+chin_pcb_screws,Fasteners,buy,2,44.0 x 3.7 x 5.5,DESIGN,2x M2x4 thread-forming
+display_7in_dsi,Display_Assembly,buy,1,165.0 x 99.8 x 4.5,PLACEHOLDER,ILI9881C + GT911 panel; outline unpublished
+midframe,Internal_Components,3D print,1,170.2 x 120.7 x 19.6,INFERRED/DESIGN,"plate, cut-out, blocks and FPC window from V1; tongues and thickness DESIGN"
+foam_gasket,Display_Assembly,cut sheet,1,159.0 x 95.8 x 0.4,DESIGN,0.4 mm foam tape
+pi_bushings,Fasteners,buy,4,55.0 x 64.0 x 3.8,DESIGN,"4x M2.5 flanged threaded bushing, body 3.3"
+power_board_bushings,Fasteners,buy,4,46.8 x 94.5 x 1.8,DESIGN,"4x M2.5 flanged threaded bushing, body 1.3"
+display_adapter_pcb,Internal_Components,PCB (outline model),1,69.9 x 86.1 x 1.0,ORIGINAL outline,function INFERRED: routes the 40-pin panel FPC; netlist never published
+display_adapter_parts,Internal_Components,buy,2,7.1 x 61.5 x 1.6,ORIGINAL positions,FPC connector and QFN seen in V1; heights PLACEHOLDER
+raspberry_pi_5_pcb,Internal_Components,buy,1,56.0 x 85.0 x 1.5,ORIGINAL,"85 x 56, hole pattern and port centres from RP-008347-DS"
+pi5_connectors,Internal_Components,buy,6,54.8 x 81.3 x 16.0,ORIGINAL positions,"port centres documented, body heights ESTIMATED"
+pi5_gpio_header,Internal_Components,buy,1,5.1 x 50.8 x 8.5,ORIGINAL position,
+pi5_ics,Internal_Components,buy,3,18.8 x 43.5 x 2.4,ESTIMATED,
+cooler,Internal_Components,buy,1,30.6 x 62.0 x 11.2,MEASURED layout (V8),fins + 30 mm fan as in the official render; envelope of the Raspberry Pi Active Cooler (13.7 high)
+fan_25x25x7,Internal_Components,buy,2,25.0 x 7.0 x 25.0,ORIGINAL position,V1 shows a 25 mm axial fan on edge behind the vents
+speaker_right,Internal_Components,buy,1,5.7 x 20.0 x 11.0,PLACEHOLDER,behind the grille; the second speaker is unresolved
+battery_A,Internal_Components,buy,1,79.6 x 60.0 x 12.0,ORIGINAL footprint,8000 mAh 29.6 Wh LiPo; thickness INFERRED
+battery_A_pcm,Internal_Components,buy,1,10.2 x 58.0 x 9.0,ORIGINAL footprint,
+battery_B,Internal_Components,buy,1,79.6 x 60.0 x 12.0,ORIGINAL footprint,8000 mAh 29.6 Wh LiPo; thickness INFERRED
+battery_B_pcm,Internal_Components,buy,1,10.2 x 58.0 x 9.0,ORIGINAL footprint,
+battery_module_pcb,Internal_Components,PCB (outline model),1,47.8 x 104.5 x 1.6,MEASURED size (V10),104.5 x 47.8; position and hole pattern DESIGN
+battery_module_parts,Internal_Components,buy,9,38.5 x 103.4 x 3.2,MEASURED positions (V10),"inductor, TPS61088, USB-C, battery connectors, MOSFETs; +-1 mm"
+latch_housing,Keyboard_Assembly,3D print,1,55.8 x 15.7 x 9.6,ORIGINAL footprint / DESIGN,block outline and round opening from V1; cavities DESIGN
+latch_rocker,Keyboard_Assembly,3D print,1,17.8 x 8.8 x 2.0,DESIGN,lifts the pin when the button goes down; 1 mm steel plate with a 2 mm steel rod as axle; relief on the underside clears the tilting pin slot
+latch_pin,Keyboard_Assembly,3D print,1,4.4 x 4.4 x 5.2,DESIGN,"enters the pocket from the FRONT, as the photo requires; flats stop it turning"
+latch_spring,Keyboard_Assembly,buy,1,4.2 x 4.2 x 5.5,DESIGN,"compression spring OD 4.2, wire 0.4, 5 active turns, free length 7.5; envelope only"
+latch_screws,Fasteners,buy,2,47.5 x 4.5 x 9.7,DESIGN,2x M2.5x8
+latch_inserts,Fasteners,buy,2,46.7 x 3.7 x 4.0,DESIGN,2x M2.5x4 heat-set
+back_panel,Back_Shell,CNC aluminium,1,175.0 x 125.0 x 8.2,DOCUMENTED material / MEASURED layout,"CNC aluminium (S20); ribs, grille and GPIO slot scaled from the Pilet 5 panel render"
+back_panel_spacers,Fasteners,buy,2,5.0 x 63.0 x 14.4,DESIGN,2x spacer 5.0/2.7 x 14.4
+back_panel_screws,Fasteners,buy,4,166.3 x 64.9 x 20.0,INFERRED,2x M2.5x20 + 2x M2.5x6 countersunk
+pi_screws,Fasteners,buy,2,4.5 x 62.5 x 6.7,INFERRED,2x M2.5x5
+power_board_screws,Fasteners,buy,4,45.3 x 93.0 x 4.6,DESIGN,4x M2.5x3
+midframe_inserts,Fasteners,buy,4,165.2 x 89.8 x 19.6,DESIGN,"2x M2.5x4, 2x M2.5x5 heat-set"
+chin_screws,Fasteners,buy,2,164.3 x 4.5 x 12.3,INFERRED,"2x M2.5x10 socket cap, black"
+usb_receiver,Keyboard_Assembly,buy,1,12.2 x 7.6 x 4.6,INFERRED,2.4 GHz receiver of the Rii keyboard in the USB 3.0 port; size ESTIMATED
+cable_lanes,Internal_Components,buy,4,128.7 x 91.5 x 17.9,ESTIMATED,"reserved space, not verified routes: battery leads, 5 V lead, DSI flat cable, panel flat cable"
+module_front_shell,Keyboard_Assembly,3D print,1,175.0 x 62.0 x 20.8,"MEASURED (V11,V12,U1)","outline, all openings, recess and split line measured; inner bosses and ribs DESIGN"
+keycaps,Keyboard_Assembly,buy,66,105.5 x 52.8 x 3.9,MEASURED (V11),"66 keys of the modified Rii keyboard; use the original rubber keys, STL is a stand-in"
+key_mat,Keyboard_Assembly,buy,1,144.2 x 53.0 x 2.2,PLACEHOLDER,rubber dome sheet of the Rii keyboard
+rii_board,Keyboard_Assembly,buy,1,145.2 x 54.0 x 1.0,PLACEHOLDER,modified Rii mini keyboard electronics; real outline must be measured on the donor
+touchpad,Keyboard_Assembly,buy,1,33.7 x 33.7 x 4.2,MEASURED (V11),"33.7 x 33.7, recessed in a bevelled frame; recess depth ESTIMATED"
+dpad_and_side_keys,Keyboard_Assembly,buy,3,37.2 x 16.4 x 4.3,MEASURED (V11),part of the Rii key set
+scroll_roller,Keyboard_Assembly,3D print,1,15.8 x 14.0 x 14.0,MEASURED length (V11) / ESTIMATED diameter,
+roller_shaft,Keyboard_Assembly,buy,1,19.7 x 3.0 x 3.0,DESIGN,3 mm steel pin; the original encoder is not published
+trackball_unit,Keyboard_Assembly,buy,1,16.2 x 16.2 x 10.4,MEASURED bezel (V11),read as a trackball from its round shiny insert (INFERRED); body is a PLACEHOLDER
+trackball_ball,Keyboard_Assembly,buy,1,7.6 x 7.6 x 7.6,MEASURED (V11),
+controls_bracket,Keyboard_Assembly,3D print,1,22.2 x 43.6 x 7.7,DESIGN,carries the roller shaft and the trackball; original support never published
+controls_cable,Keyboard_Assembly,buy,1,11.7 x 4.0 x 0.3,DESIGN,flat cable lane from the trackball/roller to the board; ORIGINAL wiring unknown
+rii_battery,Keyboard_Assembly,buy,1,40.0 x 30.0 x 4.1,PLACEHOLDER,450 mAh cell of the donor keyboard
+module_back_panel,Keyboard_Assembly,3D print,1,175.0 x 62.0 x 21.6,MEASURED outline / DESIGN,dark lower half; posts support the board and the docking tab
+tab_nuts,Fasteners,buy,3,40.8 x 5.0 x 2.0,DESIGN,"3x M2.5 hex nut ISO 4032 (5.0 x 2.0), held with a drop of glue"
+docking_tab,Keyboard_Assembly,3D print,1,51.2 x 32.1 x 2.9,MEASURED (U1),"two thick pads, thinner middle, blind front pocket; hidden root with 3 nut pockets DESIGN"
+module_screws,Fasteners,buy,9,168.0 x 56.4 x 25.0,DESIGN,"4x M2.5x25 + 3x M2.5x20 csk, 2x M2.5x8 pan; the face shows no screws in any photo"
+module_inserts,Fasteners,buy,6,167.0 x 55.4 x 7.1,DESIGN,"6x M2.5 heat-set, OD 4.0"

@@ -1,0 +1,36 @@
+Item,Quantity,Manufacturer,Part number,Size,Ratings,Datasheet or source,Alternative / use,Availability
+Raspberry Pi 5,1,Raspberry Pi,Raspberry Pi 5,85 x 56 mm,"5 V, 5 A supply recommended",https://www.raspberrypi.com/products/raspberry-pi-5/,none (case is built for it),not checked
+Active Cooler,1,Raspberry Pi,Active Cooler for Raspberry Pi 5,,"5 V, 4-pin header",https://www.raspberrypi.com/products/active-cooler/,none,not checked
+"LiPo pack, 1 cell, protected",2,TO BE CHOSEN,not fixed,max 11.9 x 60 x 90 mm,"3.7 V 8000 mAh, at least 6 A continuous, with datasheet",,any pack meeting all limits,not checked
+7-inch 1280x800 DSI panel with touch,1,NOT IDENTIFIED,original unknown,,ILI9881C + GT911,,,not checked
+"Rii mini keyboard with touchpad, donor",1,Rii,"X1 class, exact model unknown",151 x 59 x 12.5 mm,"2.4 GHz, 300 to 450 mAh",https://manuals.plus/ae/33004421930,measure before buying more,not checked
+Axial fan 25 x 25 x 7,1,TO BE CHOSEN,not fixed,25 x 25 x 7 mm,5 V,,,not checked
+"Heat-set insert M2.5, OD 4.0, L 4",8,generic,no part number fixed,,,https://www.albanycountyfasteners.com/media/64/3d/5a/1764619189/heat-set-insert-specs.pdf,L 3.5,not checked
+"Heat-set insert M2.5, OD 4.0, L 5",2,generic,,,,,L 4,not checked
+"Flanged threaded bushing M2.5, body 4.3",8,custom,drawn in CAD,,,,turn from brass,not checked
+Countersunk screw M2.5x25,4,generic,ISO 10642 or ISO 7046,,,,,not checked
+Countersunk screw M2.5x20,5,generic,ISO 10642 or ISO 7046,,,,"3 tab, 2 back panel",not checked
+Countersunk screw M2.5x6,2,generic,ISO 10642 or ISO 7046,,,,,not checked
+"Socket cap screw M2.5x10, black",2,generic,ISO 4762,,,,,not checked
+Pan head screw M2.5x8,4,generic,ISO 7045,,,,"2 latch, 2 bracket",not checked
+Pan head screw M2.5x5,2,generic,ISO 7045,,,,Pi,not checked
+Pan head screw M2.5x3,4,generic,ISO 7045,,,,battery board,not checked
+Thread-forming screw M2x4,2,generic,,,,,chin board,not checked
+Hex nut M2.5,3,generic,ISO 4032,5.0 x 2.0 mm,,,docking tab,not checked
+Spacer 5.0 / 2.7 x 14.4,2,custom,drawn in CAD,,,,cut from tube,not checked
+"Compression spring OD 4.2, wire 0.4, 5 turns, L 7.5",1,TO BE CHOSEN,not fixed,,about 0.9 N/mm,,,not checked
+Steel rod 2.0 x 8.8,1,generic,,,,,rocker axle,not checked
+Steel rod 3.0 x 19.7,1,generic,,,,,roller shaft,not checked
+Foam tape 0.4 mm,1,generic,,,,,,not checked
+printed: controls_bracket,1,own,02_STL/controls_bracket.stl,,,,,
+printed: docking_tab,1,own,02_STL/docking_tab.stl,,,,,
+printed: front_shell,1,own,02_STL/front_shell.stl,,,,,
+printed: latch_housing,1,own,02_STL/latch_housing.stl,,,,,
+printed: midframe,1,own,02_STL/midframe.stl,,,,,
+printed: module_back_panel,1,own,02_STL/module_back_panel.stl,,,,,
+printed: module_front_shell,1,own,02_STL/module_front_shell.stl,,,,,
+printed: orange_button_cap,1,own,02_STL/orange_button_cap.stl,,,,,
+printed: release_button,1,own,02_STL/release_button.stl,,,,,
+printed: scroll_roller,1,own,02_STL/scroll_roller.stl,,,,,
+printed: slide_switch_cap,1,own,02_STL/slide_switch_cap.stl,,,,,
+CNC back panel,1,own,01_CAD/Back_Shell/back_panel.step,,aluminium 6061,,printed for fit check,
