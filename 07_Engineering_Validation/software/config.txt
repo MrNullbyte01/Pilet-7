@@ -1,0 +1,22 @@
+# Pilet 7 (Raspberry Pi 5) - additions for /boot/firmware/config.txt, Raspberry Pi OS Bookworm or Trixie, 64-bit
+# Checked only against the official overlay list. NOT tested on hardware.
+[pi5]
+dtoverlay=vc4-kms-v3d
+dtparam=i2c_arm=on
+
+# --- DISPLAY: BLOCKED until the panel is identified. Enable ONE line that matches YOUR panel. -------------------
+# The original (1280x800, ILI9881C + GT911) has no published init sequence or overlay.
+# Examples of panels the official kernel supports by name (different resolution and size than the original!):
+#dtoverlay=vc4-kms-dsi-waveshare-panel-v2,7_0_inch_a
+#dtoverlay=vc4-kms-dsi-ili9881-7inch
+# GT911 touch wired separately to the header I2C bus:
+#dtoverlay=goodix,interrupt=4,reset=17
+
+# --- POWER: enable only after the 5 V rail has been proven at 5 A on the bench (test E4 in the test plan) -------
+#usb_max_current_enable=1
+
+# --- FANS: the Active Cooler uses the Pi's only fan header. The 25 mm case fan needs 5 V, GND and a transistor.
+#dtoverlay=gpio-fan,gpiopin=12,temp=55000
+
+# --- NVMe: the original module does not fit this enclosure (see report). For bench use only:
+#dtparam=pciex1
